@@ -1,24 +1,6 @@
-# 🚍 MHD Wiki
+# 🏠 Domovská stránka
 
-Vítejte na oficiální wiki naší Roblox hry!
+Vítejte v naší Roblox MHD hře!  
+Na této wiki najdete všechny informace o hře, pravidlech, rolích a vozidlech.
 
-## 🧾 O hře
-Naše hra je zaměřená na MHD roleplay.  
-
-## 👮 Role
-- Řidič – řídí autobusy  
-- Dispečer – řídí provoz  
-- Revizor – kontroluje jízdenky  
-
-## 📜 Pravidla
-- Zákaz spamu  
-- Respektuj ostatní  
-- Dodržuj roleplay  
-
-## 🚍 Vozidla
-- Karosa B941  
-- Solaris Urbino  
-
-## 🔗 Odkazy
-- [Discord](https://discord.gg/rjMDaka7nb)
-- [Roblox hra](https://www.roblox.com/games/...)
+Můžete se zde rychle orientovat a najít všechno potřebné, abyste mohli začít hrát a užívat si roleplay.
